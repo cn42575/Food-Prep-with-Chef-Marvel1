@@ -1,0 +1,183 @@
+body {
+  font-family: 'Prompt', sans-serif;
+  background-color: #fef6f9;
+  padding: 20px;
+  color: #333;
+}
+
+.container {
+  max-width: 500px;
+  margin: auto;
+  background-color: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2 {
+  color: #cc6699;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+input, select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 15px;
+  background-color: #cc6699;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #b35885;
+}
+
+.hidden {
+  display: none;
+}
+
+/* รีเซ็ตพื้นฐาน */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Prompt', sans-serif;
+  line-height: 1.6;
+  background-color: #fdf6f9;
+  color: #333;
+}
+
+/* พื้นที่ Container */
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* Header */
+.site-header {
+  background-color: #ffccdd;
+  padding: 20px 0;
+}
+
+.site-header h1 {
+  text-align: center;
+  color: #b30059;
+}
+
+.navbar {
+  margin-top: 10px;
+}
+
+.nav-menu {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  padding: 10px 0;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: #b30059;
+  font-weight: bold;
+  transition: color 0.2s ease;
+}
+
+.nav-menu a:hover {
+  color: #333;
+}
+
+/* Hero Section */
+.hero {
+  background-color: #fff0f5;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 2em;
+  margin-bottom: 10px;
+  color: #cc6699;
+}
+
+.hero p {
+  font-size: 1.1em;
+  margin-bottom: 20px;
+}
+
+.btn {
+  padding: 12px 24px;
+  background-color: #cc6699;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background-color: #b35885;
+}
+
+/* Footer */
+.site-footer {
+  background-color: #ffccdd;
+  padding: 20px 0;
+  text-align: center;
+  font-size: 0.9em;
+  color: #555;
+  margin-top: 40px;
+}
+
+/* 📱 Responsive Layout */
+@media (max-width: 768px) {
+  .nav-menu {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero h2 {
+    font-size: 1.5em;
+  }
+
+  .btn {
+    width: 80%;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    font-size: 0.95em;
+  }
+
+  .hero {
+    padding: 30px 10px;
+  }
+
+  .hero h2 {
+    font-size: 1.3em;
+  }
+
+  .btn {
+    font-size: 1em;
+    padding: 10px 20px;
+  }
+}

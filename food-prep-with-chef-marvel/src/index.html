@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="th">
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Food Prep with Chef Marvel</title>
+  <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <header class="site-header">
+    <div class="container">
+      <h1>Food Prep with Chef Marvel 🐾</h1>
+      <nav class="navbar">
+        <ul class="nav-menu">
+          <li><a href="#">หน้าแรก</a></li>
+          <li><a href="#">วางแผนอาหาร</a></li>
+          <li><a href="#">สูตรอาหาร</a></li>
+          <li><a href="#">บทความ</a></li>
+          <li><a href="#">เกี่ยวกับเรา</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="hero">
+    <div class="container">
+      <h2>ให้น้องแมวของคุณกินดี อยู่ดี</h2>
+      <p>จัดมื้ออาหารให้น้องแมวหลากหลายไม่มีเบื่อ</p>
+      <a href="#" class="btn">START</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 CatMealPlanner.com | รักแมวของคุณด้วยโภชนาการที่ดี ❤️</p>
+    </div>
+  </footer>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="th">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Meal Planner น้องแมว</title>
+  <link rel="stylesheet" href="style.css" />
+  <div class="container">
+    <h1>วางแผนมื้ออาหารให้น้องแมว 🐱</h1>
+    <form id="mealForm">
+      <label>ชื่อน้องแมว:
+        <input type="text" id="catName" required />
+      </label>
+      <label>อายุ (ปี):
+        <input type="number" id="catAge" required />
+      </label>
+      <label>น้ำหนัก (กก.):
+        <input type="number" id="catWeight" required />
+      </label>
+      <label>ชอบอาหารประเภท:
+        <select id="foodType" required>
+          <option value="dry">อาหารเม็ด</option>
+          <option value="wet">อาหารเปียก</option>
+          <option value="mix">ผสม</option>
+          <option value="home">ทำเอง</option>
+        </select>
+      </label>
+      <button type="submit">สร้างเมนูอาหาร</button>
+    </form>
+
+    <div id="result" class="hidden">
+      <h2>เมนูที่แนะนำสำหรับ <span id="displayName"></span> 😺</h2>
+      <p id="mealSuggestion"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="th">
+
+  <meta charset="UTF-8" />
+  <title>สูตรอาหารแมว | CatMealPlanner</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+  <header>
+    <h1>สูตรอาหารแมว 🍗</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">หน้าแรก</a></li>
+        <li><a href="meal-planner.html">วางแผนอาหาร</a></li>
+        <li><a href="recipes.html">สูตรอาหาร</a></li>
+        <li><a href="articles.html">บทความ</a></li>
+        <li><a href="about.html">เกี่ยวกับเรา</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="recipe">
+      <h2>ไก่ต้มผสมข้าวและแครอท</h2>
+      <ul>
+        <li>เนื้อไก่ต้ม 50 กรัม</li>
+        <li>ข้าวสุก 30 กรัม</li>
+        <li>แครอทนึ่งบด 10 กรัม</li>
+      </ul>
+      <p><strong>วิธีทำ:</strong> ผสมทุกอย่างเข้าด้วยกัน บดพอหยาบ ให้น้องแมวทานขณะอุ่น</p>
+    </section>
+
+    <section class="recipe">
+      <h2>ปลานึ่งฟักทองบด</h2>
+      <ul>
+        <li>ปลาโอหรือปลาทู 50 กรัม</li>
+        <li>ฟักทองนึ่ง 20 กรัม</li>
+      </ul>
+      <p><strong>วิธีทำ:</strong> นำปลานึ่งแล้วแกะก้างออก บดรวมกับฟักทอง</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 CatMealPlanner.com</p>
+  </footer>
+</body>
+</html>
+
+<main>
+  <h2>บทความล่าสุด</h2>
+  <article>
+    <h3>แมวเบื่ออาหาร? วิธีแก้ที่ได้ผล</h3>
+    <p>สาเหตุแมวเบื่ออาหารมีหลายอย่าง เช่น การเปลี่ยนอาหารบ่อย หรือมีปัญหาช่องปาก...</p>
+    <a href="#">อ่านต่อ</a>
+  </article>
+
+  <article>
+    <h3>โภชนาการพื้นฐานของแมว</h3>
+    <p>แมวต้องการโปรตีนสูง ไขมันที่ดี และควรเลี่ยงคาร์โบไฮเดรตสูง...</p>
+    <a href="#">อ่านต่อ</a>
+  </article>
+</main>
+
+<main>
+  <h2>เกี่ยวกับเรา</h2>
+  <p>เว็บไซต์นี้สร้างขึ้นโดยทีมผู้รักแมว เพื่อช่วยเจ้าของแมววางแผนอาหารให้น้องแมวอย่างเหมาะสม</p>
+</main>
+
+<main>
+  <h2>ติดต่อเรา</h2>
+  <p>หากมีคำถามเพิ่มเติม สามารถติดต่อผ่านอีเมล: support@catmealplanner.com</p>
+</main>
